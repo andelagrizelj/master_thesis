@@ -1,9 +1,35 @@
 data/
+*.pkl
+*.npy
+*.pt
+*.xlsx
+*.xls
+*.parquet
+*.csv
 
-# Jupyter checkpoints
+# Results and figures produced from that data
+results/
+figures/
+sheets/
+embeddings/
+models/
+
+# Python
+__pycache__/
+*.py[cod]
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
+.venv/
+venv/
+.env
 
-# macOS system files
+# Editor settings
+.vscode/
+
+# macOS
 .DS_Store
 .AppleDouble
+
+# R notebook
+.RData
+.Rhistory
