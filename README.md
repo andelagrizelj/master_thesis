@@ -1,8 +1,9 @@
-# Predicting the Duration of Sick Leave after Occupational Accidents
-
+# From Static Heuristics to Dynamic Personalization: A Data-Driven Approach for Predicting Sick Leave Duration in Occupational Accident Insurance
 Code for my Master's thesis in **Medical Informatics at the University of Tübingen**.
 
-**Supervisors:** Prof. Carsten Eickhoff and Prof. Tjeerd Dijkstra
+**Student/Author:** Anđela Grizelj
+
+**Supervisors:** Prof. Dr. Carsten Eickhoff and Dr. Tjeerd Dijkstra
 
 The thesis asks whether the duration of sick leave after a work accident can be forecast better by
 a learned model than by the rule-based instrument currently used in the German statutory accident
@@ -44,7 +45,7 @@ about the individual patient. Two people with the same diagnosis, but different 
 injuries or pre-existing conditions, receive the same forecast.
 
 This thesis tests whether a learned model, using only the documentation available when a case is
-opened, produces a better individual forecast — and where any improvement comes from.
+opened, produces a better individual forecast, and where any improvement comes from.
 
 ## What the project does
 
@@ -275,7 +276,6 @@ table, or to any artefact derived from them, none of which are distributed here.
 
 **Andela Grizelj**
 Master's thesis, Medical Informatics, University of Tübingen
-Supervisors: Prof. Carsten Eickhoff, Prof. Tjeerd Dijkstra
+Supervisors: Prof. Dr. Carsten Eickhoff, Dr. Tjeerd Dijkstra
 
-For questions about the data, please contact the data holders directly; the extract cannot be shared
-through this repository.
+For questions about the data, please contact the data holders directly.
